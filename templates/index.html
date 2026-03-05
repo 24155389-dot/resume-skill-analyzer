@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>AI Resume Skill Analyzer</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Resume Skill Analyzer</h1>
+
+<form action="/analyze" method="post" enctype="multipart/form-data">
+
+<label>Upload Resume (PDF)</label>
+<input type="file" name="resume">
+
+<label>Job Description</label>
+<textarea name="job_desc" rows="8"></textarea>
+
+<button type="submit">Analyze Resume</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
